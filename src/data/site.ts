@@ -11,7 +11,7 @@ export const site = {
   university: 'Universidad Nacional de San Cristóbal de Huamanga (UNSCH)',
   url: 'https://tjgo-jdd.github.io',
   bio:
-    'Ingeniero civil en formación por la Universidad Nacional de San Cristóbal de Huamanga, enfocado en automatización y programación aplicada a la ingeniería civil. Especializado en interoperabilidad de software y desarrollo de herramientas tecnológicas para optimizar procesos en proyectos de ingeniería. Creador de software de escritorio orientado a la automatización de tareas técnicas, integrando análisis estructural, procesamiento de datos y flujos de trabajo computacionales para mejorar la eficiencia y precisión en proyectos de ingeniería.',
+    'Ingeniero civil por la Universidad Nacional de San Cristóbal de Huamanga, enfocado en automatización y programación aplicada a la ingeniería civil. Especializado en interoperabilidad de software y desarrollo de herramientas tecnológicas para optimizar procesos en proyectos de ingeniería. Creador de software de escritorio orientado a la automatización de tareas técnicas, integrando análisis estructural, procesamiento de datos y flujos de trabajo computacionales para mejorar la eficiencia y precisión en proyectos de ingeniería.',
   photo: '/assets/img/FOTO.png',
   fieldPhoto: '/assets/img/PROFILE_PHOTO.jpg',
   logo: '/assets/img/LOGO2.png',
