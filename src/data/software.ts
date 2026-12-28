@@ -387,7 +387,51 @@ export const software: Software[] = [
         images: seq((i) => `VL${i}.jpg`, 1, 7),
     links: [{ kind: 'github', label: 'GitHub TJGO-JDD', href: 'https://github.com/TJGO-JDD' }],
   },
+
+{
+  slug: 'E030-2026-hp-prime',
+  name: 'E.030-2026 TJGO',
+  category: 'Estructuras',
+  areas: ['estructuras', 'software'],
+  status: 'estable',
+  featured: true,
+  summary: 'Aplicación para el análisis sísmico estático y espectro de diseño según la Norma E.030-2026, desarrollada para HP Prime.',
+  description: [
+    'E.030-2026 TJGO es una aplicación desarrollada en HP Prime (HP PPL) para facilitar el desarrollo del análisis sísmico de edificaciones conforme a la Norma Técnica E.030 del Reglamento Nacional de Edificaciones.',
+    'Integra una interfaz gráfica interactiva basada en la API NABLA TJGO, que permite ingresar los parámetros de la edificación, realizar los cálculos y visualizar los resultados mediante tablas, gráficos y una memoria de cálculo.'
+  ],
+  features: [
+    'Selección de ubicación geográfica y determinación de la zona sísmica.',
+    'Definición del perfil de suelo y parámetros correspondientes.',
+    'Selección de categoría de uso y factor de importancia U.',
+    'Definición del sistema estructural y factores de irregularidad.',
+    'Cálculo del periodo fundamental de vibración.',
+    'Análisis sísmico estático en las direcciones X e Y.',
+    'Generación y visualización del espectro de diseño.',
+    'Tabla de valores del espectro: T, C, Sa, Sv y Sd.',
+    'Distribución de fuerzas sísmicas por niveles.',
+    'Gráficos de fuerzas, cortantes y momentos de volteo.',
+    'Memoria de cálculo con desarrollo paso a paso.'
+  ],
+  tech: ['HP Prime (PPL)', 'API NABLA TJGO'],
+  images: [
+    img('E030 (1).jpg'),
+    img('E030 (2).jpg')
+  ],
+  links: [
+    {
+      kind: 'youtube',
+      label: 'Canal de YouTube TJGO',
+      href: 'https://www.youtube.com/@TJGO-JDD'
+    }
+  ]
+},
+
+  
 ];
+
+
+
 
 export const softwareCategories = Array.from(new Set(software.map((s) => s.category)));
 export const findSoftware = (slug: string) => software.find((s) => s.slug === slug);
