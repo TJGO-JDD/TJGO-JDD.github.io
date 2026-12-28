@@ -293,7 +293,7 @@ export const software: Software[] = [
     name: 'TJGO STATS',
     category: 'Hidrología',
     areas: ['hidrologia', 'software'],
-    status: 'en-desarrollo',
+    status: 'estable',
     summary: 'Análisis estadístico hidrológico con reporte automático en Word: 8 distribuciones teóricas y conclusiones.',
     description: [
       'Programa en Python que genera un reporte automático en Word con el análisis de 8 distribuciones teóricas y sus conclusiones.',
@@ -308,7 +308,7 @@ export const software: Software[] = [
     name: 'PREC TJGO',
     category: 'Hidrología',
     areas: ['hidrologia', 'software'],
-    status: 'ficha-pendiente',
+    status: 'estable',
     summary: 'Ficha técnica en preparación.',
     description: ['La documentación de este programa se publicará próximamente.'],
     tech: [],
