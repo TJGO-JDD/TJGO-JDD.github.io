@@ -414,10 +414,7 @@ export const software: Software[] = [
     'Memoria de cálculo con desarrollo paso a paso.'
   ],
   tech: ['HP Prime (PPL)', 'API NABLA TJGO'],
-  images: [
-    img('E030 (1).jpg'),
-    img('E030 (2).jpg')
-  ],
+  images: seq((i) => `E030 (${i}).jpg`, 1, 23),
   links: [
     {
       kind: 'youtube',
