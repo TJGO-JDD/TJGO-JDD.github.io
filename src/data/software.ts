@@ -361,7 +361,7 @@ export const software: Software[] = [
     ],
     tech: ['HP Prime (PPL)', 'Nabla GUI API'],
     images: seq((i) => `SIS${i}.jpg`, 1, 10),
-    links: [{ kind: 'github', label: 'GitHub TJGO-JDD', href: 'https://github.com/TJGO-JDD' }],
+    links: [{ kind: 'github', label: 'Descargar programa', href: 'https://github.com/TJGO-JDD/VIBRACION_LIBRE_1GDL' }],
   },
   {
     slug: 'vibracion-forzada-hp-prime',
@@ -385,7 +385,7 @@ export const software: Software[] = [
     ],
     tech: ['HP Prime (PPL)', 'Nabla GUI API'],
         images: seq((i) => `VL${i}.jpg`, 1, 7),
-    links: [{ kind: 'github', label: 'GitHub TJGO-JDD', href: 'https://github.com/TJGO-JDD' }],
+    links: [{ kind: 'github', label: 'Descargar programa', href: 'https://github.com/TJGO-JDD/VIBRACION_LIBRE_1GDL_FORZADO' }],
   },
 
 {
@@ -417,9 +417,9 @@ export const software: Software[] = [
   images: seq((i) => `E030 (${i}).jpg`, 1, 23),
   links: [
     {
-      kind: 'youtube',
-      label: 'Canal de YouTube TJGO',
-      href: 'https://www.youtube.com/@TJGO-JDD'
+      kind: 'github',
+      label: 'Descargar programa TJGO',
+      href: 'https://github.com/TJGO-JDD/ZAPATAS-HP-PRIME'
     }
   ]
 },
