@@ -424,6 +424,39 @@ export const software: Software[] = [
   ]
 },
 
+    {
+    slug: 'aplicaciones-hp-prime',
+    name: 'APLICACIONES HP PRIME',
+    category: 'Estructuras',
+    areas: ['estructuras', 'software'],
+    status: 'estable',
+    featured: true,
+    summary: 'Paquete gratuito de aplicaciones para la calculadora HP Prime, en un solo archivo .rar.',
+    description: [
+      'Paquete gratuito de aplicaciones TJGO para la calculadora HP Prime, reunidas en un solo archivo .rar para descargar desde Google Drive.',
+      'Descomprime el archivo y arrastra cada carpeta .hpappdir completa a la biblioteca de aplicaciones de tu calculadora con HP Connectivity Kit.',
+    ],
+    tech: ['HP Prime (PPL)'],
+    images: [img('HP_APLICACIONES.jpg')],
+    links: [{ kind: 'drive', label: 'Descargar gratis (Google Drive)', href: 'https://drive.google.com/file/d/1kqds9hMinCGLmnin5ge6E3qJU6u_tXGL/view?usp=sharing' }],
+  },
+  {
+    slug: 'programas-hp-prime',
+    name: 'PROGRAMAS HP PRIME',
+    category: 'Estructuras',
+    areas: ['estructuras', 'software'],
+    status: 'estable',
+    featured: true,
+    summary: 'Paquete gratuito de programas para la calculadora HP Prime, en un solo archivo .rar.',
+    description: [
+      'Paquete gratuito de programas TJGO para la calculadora HP Prime, reunidos en un solo archivo .rar para descargar desde Google Drive.',
+      'Descomprime el archivo y arrastra los programas .hpprgm a la carpeta de programas de tu calculadora con HP Connectivity Kit.',
+    ],
+    tech: ['HP Prime (PPL)'],
+    images: [img('HP_PROGRAMAS.jpg')],
+    links: [{ kind: 'drive', label: 'Descargar gratis (Google Drive)', href: 'https://drive.google.com/file/d/1r3UDl84igPJdsBpYommoFthyVzyNmtG4/view?usp=sharing' }],
+  },
+
   
 ];
 
