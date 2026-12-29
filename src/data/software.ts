@@ -199,7 +199,7 @@ export const software: Software[] = [
     ],
     links: [
       { kind: 'github', label: 'Repositorio ZAPATAS-HP-PRIME', href: 'https://github.com/TJGO-JDD/ZAPATAS-HP-PRIME' },
-      { kind: 'drive', label: 'Descarga (Google Drive)', href: 'https://drive.google.com/drive/folders/1kXZPhPcEOJm0wNkLVXE5Ml3qUSBW-hq9?usp=drive_link' },
+      { kind: 'drive', label: 'Descarga (Google Drive)', href: 'https://drive.google.com/drive/folders/1Dt24iRBpdpClb2FWv2OOJVJH0TiIXivc?usp=sharing' },
     ],
   },
   {
@@ -419,7 +419,7 @@ export const software: Software[] = [
     {
       kind: 'github',
       label: 'Descargar programa TJGO',
-      href: 'https://github.com/TJGO-JDD/ZAPATAS-HP-PRIME'
+      href: 'https://github.com/TJGO-JDD/E030_2026_HPPRIME'
     }
   ]
 },
